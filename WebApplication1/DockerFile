@@ -5,7 +5,7 @@ EXPOSE 10000
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 WORKDIR /src
 COPY ["WebApplication1.csproj", "./"]
-RUN dotnet restore "WebApplication3.csproj"
+RUN dotnet restore "WebApplication1.csproj"
 COPY . .
 RUN dotnet build "WebApplication1.csproj" -c Release -o /app/build
 
